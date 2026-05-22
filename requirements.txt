@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+numpy
+scikit-learn
+joblib
+tensorflow
+streamlit
+streamlit-webrtc
+av
